@@ -1,0 +1,44 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://animal/animal.gd" id="1"]
+[ext_resource type="PackedScene" path="res://animal/Fox.glb" id="2"]
+
+[sub_resource type="ProceduralSkyMaterial" id="sm"]
+
+[sub_resource type="Sky" id="sk"]
+sky_material = SubResource("sm")
+
+[sub_resource type="Environment" id="env"]
+background_mode = 2
+sky = SubResource("sk")
+tonemap_mode = 2
+
+[sub_resource type="StandardMaterial3D" id="gm"]
+albedo_color = Color(0.35, 0.46, 0.28, 1)
+roughness = 1.0
+
+[sub_resource type="PlaneMesh" id="gp"]
+material = SubResource("gm")
+size = Vector2(160, 160)
+
+[node name="Animal" type="Node3D"]
+script = ExtResource("1")
+
+[node name="Fox" parent="." instance=ExtResource("2")]
+rotation_degrees = Vector3(0, 125, 0)
+
+[node name="Ground" type="MeshInstance3D" parent="."]
+mesh = SubResource("gp")
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="."]
+environment = SubResource("env")
+
+[node name="Sun" type="DirectionalLight3D" parent="."]
+rotation_degrees = Vector3(-42, 35, 0)
+shadow_enabled = true
+directional_shadow_max_distance = 60.0
+
+[node name="Camera3D" type="Camera3D" parent="."]
+position = Vector3(0, 0.75, 1.9)
+rotation_degrees = Vector3(-13, 0, 0)
+fov = 60.0

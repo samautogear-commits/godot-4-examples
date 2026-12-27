@@ -1,0 +1,30 @@
+# Godot 4 examples
+
+Eight small examples for Godot 4 in one project. Each one does one thing, with one short script to copy. No add-ons.
+
+![Sky, water, texture, animated fox, explosion and forest in Godot 4](pictures/examples.jpg)
+
+[Download as ZIP](https://github.com/samautogear-commits/godot-4-examples/archive/refs/heads/main.zip), open `project.godot` in Godot 4 and press F5. Tab shows the next example. All eight were run in Godot 4.8.
+
+| Example | Script | Guide with steps |
+|---|---|---|
+| 360 sky, with sunlight that matches the picture | [sky.gd](sky/sky.gd) | [How to add a 360 sky](https://samautogear-commits.github.io/guides/godot-sky/) |
+| Water shader with waves, sparkle and foam around rocks | [water.gd](water/water.gd) | [How to make water with foam](https://samautogear-commits.github.io/guides/godot-water/) |
+| Seamless texture with a normal map | [wall.gd](texture/wall.gd) | [How to use a texture and a normal map](https://samautogear-commits.github.io/guides/godot-textures/) |
+| Fast sounds that overlap and never sound the same twice | [shoot.gd](sounds/shoot.gd) | [How to play sound effects](https://samautogear-commits.github.io/guides/godot-sounds/) |
+| GLB animations: idle, walk and run, with a smooth blend | [animal.gd](animal/animal.gd) | [How to play GLB animations](https://samautogear-commits.github.io/guides/godot-animations/) |
+| Explosion from a sprite sheet, no particles | [explode.gd](explosion/explode.gd) | [How to play an explosion](https://samautogear-commits.github.io/guides/godot-explosions/) |
+| Forest of 2000 trees with MultiMesh | [forest.gd](forest/forest.gd) | [How to make a forest](https://samautogear-commits.github.io/guides/godot-forest/) |
+| Inventory with slots, piles and drag and drop | [inventory.gd](inventory/inventory.gd) | [How to make an inventory](https://samautogear-commits.github.io/guides/godot-inventory/) |
+
+## More models, sounds and pictures
+
+- Free: [free game assets](https://github.com/samautogear-commits/free-game-assets) and the [free game kit](https://lanternrocket.itch.io/free-game-kit)
+- Whole packs for $1 each: [animated animals and people](https://lanternrocket.itch.io/64-animated-animals), [skies](https://lanternrocket.itch.io/32-game-skies), [effects](https://lanternrocket.itch.io/33-game-effects), [nature models](https://lanternrocket.itch.io/88-nature-models), [icons](https://lanternrocket.itch.io/384-game-icons), [surfaces with maker tools](https://lanternrocket.itch.io/64-game-surfaces), [sci-fi sounds](https://lanternrocket.itch.io/sci-fi-sound-pack)
+- Make your own in the browser: [sky maker](https://samautogear-commits.github.io/sky-maker/), [texture maker](https://samautogear-commits.github.io/texture-maker/), [sound maker](https://samautogear-commits.github.io/sound-maker/)
+
+## What you may do
+
+The scripts and scenes are under the [MIT license](LICENSE). The model, picture and sound files may be used in your games and apps, free or paid, without credit. Only do not sell or give away those files by themselves.
+
+Made with the help of AI, and tested.

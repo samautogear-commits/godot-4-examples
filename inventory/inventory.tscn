@@ -1,0 +1,17 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://inventory/inventory.gd" id="1"]
+[ext_resource type="Texture2D" path="res://inventory/icons/Sword.png" id="2"]
+[ext_resource type="Texture2D" path="res://inventory/icons/Potion_Red.png" id="3"]
+[ext_resource type="Texture2D" path="res://inventory/icons/Chest.png" id="4"]
+[ext_resource type="Texture2D" path="res://inventory/icons/Mushroom_Red.png" id="5"]
+[ext_resource type="Texture2D" path="res://inventory/icons/Teddy_Bear.png" id="6"]
+[ext_resource type="Texture2D" path="res://inventory/icons/Rocket.png" id="7"]
+
+[node name="Inventory" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+script = ExtResource("1")
+icons = Array[Texture2D]([ExtResource("2"), ExtResource("3"), ExtResource("4"), ExtResource("5"), ExtResource("6"), ExtResource("7")])
