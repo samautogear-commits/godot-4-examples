@@ -1,10 +1,10 @@
 # Godot 4 examples
 
-Eight small examples for Godot 4 in one project. Each one does one thing, with one short script to copy. No add-ons.
+Nine small examples for Godot 4 in one project. Each one does one thing, with one short script to copy. No add-ons.
 
 ![Sky, water, texture, animated fox, explosion and forest in Godot 4](pictures/examples.jpg)
 
-[Download as ZIP](https://github.com/samautogear-commits/godot-4-examples/archive/refs/heads/main.zip), open `project.godot` in Godot 4 and press F5. Tab shows the next example. All eight were run in Godot 4.8.
+[Download as ZIP](https://github.com/samautogear-commits/godot-4-examples/archive/refs/heads/main.zip), open `project.godot` in Godot 4 and press F5. Tab shows the next example. All nine were run in Godot 4.8.
 
 | Example | Script | Guide with steps |
 |---|---|---|
@@ -16,11 +16,12 @@ Eight small examples for Godot 4 in one project. Each one does one thing, with o
 | Explosion from a sprite sheet, no particles | [explode.gd](explosion/explode.gd) | [How to play an explosion](https://samautogear-commits.github.io/guides/godot-explosions/) |
 | Forest of 2000 trees with MultiMesh | [forest.gd](forest/forest.gd) | [How to make a forest](https://samautogear-commits.github.io/guides/godot-forest/) |
 | Inventory with slots, piles and drag and drop | [inventory.gd](inventory/inventory.gd) | [How to make an inventory](https://samautogear-commits.github.io/guides/godot-inventory/) |
+| Main menu and pause menu, with a volume that is saved | [menu.gd](menu/menu.gd) | [How to make a main menu](https://samautogear-commits.github.io/guides/godot-main-menu/) |
 
 ## More models, sounds and pictures
 
 - Free: [free game assets](https://github.com/samautogear-commits/free-game-assets) and the [free game kit](https://lanternrocket.itch.io/free-game-kit)
-- Whole packs for $1 each: [animated animals and people](https://lanternrocket.itch.io/64-animated-animals), [skies](https://lanternrocket.itch.io/32-game-skies), [effects](https://lanternrocket.itch.io/33-game-effects), [nature models](https://lanternrocket.itch.io/88-nature-models), [icons](https://lanternrocket.itch.io/384-game-icons), [surfaces with maker tools](https://lanternrocket.itch.io/64-game-surfaces), [sci-fi sounds](https://lanternrocket.itch.io/sci-fi-sound-pack)
+- Whole packs for $1 each: [animated animals and people](https://lanternrocket.itch.io/64-animated-animals), [skies](https://lanternrocket.itch.io/32-game-skies), [effects](https://lanternrocket.itch.io/33-game-effects), [nature models](https://lanternrocket.itch.io/88-nature-models), [icons](https://lanternrocket.itch.io/384-game-icons), [menu pieces](https://lanternrocket.itch.io/game-menu-pack), [surfaces with maker tools](https://lanternrocket.itch.io/64-game-surfaces), [sci-fi sounds](https://lanternrocket.itch.io/sci-fi-sound-pack)
 - Make your own in the browser: [sky maker](https://samautogear-commits.github.io/sky-maker/), [texture maker](https://samautogear-commits.github.io/texture-maker/), [sound maker](https://samautogear-commits.github.io/sound-maker/)
 
 ## What you may do

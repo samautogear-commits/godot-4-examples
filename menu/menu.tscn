@@ -1,0 +1,31 @@
+[gd_scene load_steps=7 format=3]
+
+[ext_resource type="Script" path="res://menu/menu.gd" id="1"]
+[ext_resource type="Texture2D" path="res://menu/pieces/blue_normal.png" id="2"]
+[ext_resource type="Texture2D" path="res://menu/pieces/blue_hover.png" id="3"]
+[ext_resource type="Texture2D" path="res://menu/pieces/blue_pressed.png" id="4"]
+[ext_resource type="Texture2D" path="res://menu/pieces/panel.png" id="5"]
+[ext_resource type="Texture2D" path="res://menu/forest.jpg" id="6"]
+
+[node name="Scene" type="CanvasLayer"]
+
+[node name="Background" type="TextureRect" parent="."]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+texture = ExtResource("6")
+expand_mode = 1
+stretch_mode = 6
+
+[node name="Menu" type="Control" parent="."]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+script = ExtResource("1")
+title = "My Game"
+game_scene = "res://examples.tscn"
+button_normal = ExtResource("2")
+button_hover = ExtResource("3")
+button_pressed = ExtResource("4")
+panel_picture = ExtResource("5")
