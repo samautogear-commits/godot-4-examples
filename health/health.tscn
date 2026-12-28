@@ -1,0 +1,78 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://health/fight.gd" id="1"]
+[ext_resource type="PackedScene" path="res://health/Robot.glb" id="2"]
+[ext_resource type="Script" path="res://health/health_bar.gd" id="3"]
+[ext_resource type="Texture2D" path="res://health/heart.png" id="4"]
+
+[sub_resource type="ProceduralSkyMaterial" id="sm"]
+
+[sub_resource type="Sky" id="sk"]
+sky_material = SubResource("sm")
+
+[sub_resource type="Environment" id="env"]
+background_mode = 2
+sky = SubResource("sk")
+tonemap_mode = 2
+
+[sub_resource type="StandardMaterial3D" id="gm"]
+albedo_color = Color(0.35, 0.46, 0.28, 1)
+roughness = 1.0
+
+[sub_resource type="PlaneMesh" id="gp"]
+material = SubResource("gm")
+size = Vector2(160, 160)
+
+[node name="Health" type="Node3D" node_paths=PackedStringArray("robot_bar", "my_bar")]
+script = ExtResource("1")
+robot_bar = NodePath("Screen/RobotBar")
+my_bar = NodePath("Screen/MyBar")
+
+[node name="Robot" parent="." instance=ExtResource("2")]
+rotation_degrees = Vector3(0, 20, 0)
+
+[node name="Ground" type="MeshInstance3D" parent="."]
+mesh = SubResource("gp")
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="."]
+environment = SubResource("env")
+
+[node name="Sun" type="DirectionalLight3D" parent="."]
+rotation_degrees = Vector3(-42, 35, 0)
+shadow_enabled = true
+directional_shadow_max_distance = 60.0
+
+[node name="Camera3D" type="Camera3D" parent="."]
+position = Vector3(0, 1.45, 3.1)
+rotation_degrees = Vector3(-4, 0, 0)
+fov = 50.0
+
+[node name="Screen" type="CanvasLayer" parent="."]
+
+[node name="RobotBar" type="Control" parent="Screen" node_paths=PackedStringArray("follow")]
+custom_minimum_size = Vector2(220, 24)
+layout_mode = 3
+anchors_preset = 0
+offset_right = 220.0
+offset_bottom = 24.0
+script = ExtResource("3")
+follow = NodePath("../../Robot")
+height = 2.1
+
+[node name="Heart" type="TextureRect" parent="Screen"]
+offset_left = 24.0
+offset_top = 624.0
+offset_right = 96.0
+offset_bottom = 696.0
+texture = ExtResource("4")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="MyBar" type="Control" parent="Screen"]
+layout_mode = 3
+anchors_preset = 0
+offset_left = 104.0
+offset_top = 642.0
+offset_right = 484.0
+offset_bottom = 678.0
+script = ExtResource("3")

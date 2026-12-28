@@ -1,10 +1,10 @@
 # Godot 4 examples
 
-Nine small examples for Godot 4 in one project. Each one does one thing, with one short script to copy. No add-ons.
+Ten small examples for Godot 4 in one project. Each one does one thing, with one short script to copy. No add-ons.
 
 ![Sky, water, texture, animated fox, explosion and forest in Godot 4](pictures/examples.jpg)
 
-[Download as ZIP](https://github.com/samautogear-commits/godot-4-examples/archive/refs/heads/main.zip), open `project.godot` in Godot 4 and press F5. Tab shows the next example. All nine were run in Godot 4.8.
+[Download as ZIP](https://github.com/samautogear-commits/godot-4-examples/archive/refs/heads/main.zip), open `project.godot` in Godot 4 and press F5. Tab shows the next example. All ten were run in Godot 4.8.
 
 | Example | Script | Guide with steps |
 |---|---|---|
@@ -17,6 +17,7 @@ Nine small examples for Godot 4 in one project. Each one does one thing, with on
 | Forest of 2000 trees with MultiMesh | [forest.gd](forest/forest.gd) | [How to make a forest](https://samautogear-commits.github.io/guides/godot-forest/) |
 | Inventory with slots, piles and drag and drop | [inventory.gd](inventory/inventory.gd) | [How to make an inventory](https://samautogear-commits.github.io/guides/godot-inventory/) |
 | Main menu and pause menu, with a volume that is saved | [menu.gd](menu/menu.gd) | [How to make a main menu](https://samautogear-commits.github.io/guides/godot-main-menu/) |
+| Health bar on the screen and above an enemy | [health_bar.gd](health/health_bar.gd) | [How to make a health bar](https://samautogear-commits.github.io/guides/godot-health-bar/) |
 
 ## More models, sounds and pictures
 
