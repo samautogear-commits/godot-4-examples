@@ -18,6 +18,7 @@ const EXAMPLES := [
 	["enemy", "A robot that sees you. Walk with the arrow keys and hide behind the walls"],
 	["camera", "Third person camera. Click, then turn with the mouse. W A S D walk, Shift runs, Space jumps, Escape frees the mouse"],
 	["coins", "Pick up all ten coins. Click, then turn with the mouse. W A S D walk, Shift runs, Space jumps"],
+	["doors", "Doors. Walk near and press E. The right one needs the key from the left room"],
 ]
 
 var current: Node

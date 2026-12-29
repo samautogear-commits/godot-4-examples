@@ -1,0 +1,348 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://camera/third_person.gd" id="1"]
+[ext_resource type="PackedScene" path="res://enemy/Man_Casual.glb" id="2"]
+[ext_resource type="PackedScene" path="res://forest/Tree_Pine_1.glb" id="3"]
+[ext_resource type="Texture2D" path="res://texture/bricks_color.jpg" id="4"]
+[ext_resource type="Texture2D" path="res://texture/bricks_normal.jpg" id="5"]
+[ext_resource type="PackedScene" path="res://doors/door.tscn" id="6"]
+[ext_resource type="Script" path="res://doors/door_key.gd" id="7"]
+
+[sub_resource type="ProceduralSkyMaterial" id="sm"]
+sky_top_color = Color(0.25, 0.45, 0.72, 1)
+sky_horizon_color = Color(0.72, 0.8, 0.86, 1)
+ground_horizon_color = Color(0.72, 0.8, 0.86, 1)
+
+[sub_resource type="Sky" id="sk"]
+sky_material = SubResource("sm")
+
+[sub_resource type="Environment" id="env"]
+background_mode = 2
+sky = SubResource("sk")
+tonemap_mode = 2
+ssao_enabled = true
+fog_enabled = true
+fog_light_color = Color(0.72, 0.8, 0.86, 1)
+fog_density = 0.008
+
+[sub_resource type="StandardMaterial3D" id="gm"]
+albedo_color = Color(0.36, 0.47, 0.29, 1)
+
+[sub_resource type="StandardMaterial3D" id="wm"]
+albedo_texture = ExtResource("4")
+normal_enabled = true
+normal_texture = ExtResource("5")
+uv1_triplanar = true
+uv1_world_triplanar = true
+uv1_scale = Vector3(0.5, 0.5, 0.5)
+
+[sub_resource type="BoxMesh" id="fm"]
+material = SubResource("gm")
+size = Vector3(160, 0.5, 160)
+
+[sub_resource type="BoxShape3D" id="fs"]
+size = Vector3(160, 0.5, 160)
+
+[sub_resource type="CapsuleShape3D" id="body"]
+radius = 0.35
+height = 1.7
+
+[sub_resource type="SphereShape3D" id="ball"]
+radius = 0.25
+
+[sub_resource type="BoxMesh" id="m1"]
+material = SubResource("wm")
+size = Vector3(4.6, 2.8, 0.5)
+
+[sub_resource type="BoxShape3D" id="s1"]
+size = Vector3(4.6, 2.8, 0.5)
+
+[sub_resource type="BoxMesh" id="m2"]
+material = SubResource("wm")
+size = Vector3(2.6, 2.8, 0.5)
+
+[sub_resource type="BoxShape3D" id="s2"]
+size = Vector3(2.6, 2.8, 0.5)
+
+[sub_resource type="BoxMesh" id="m3"]
+material = SubResource("wm")
+size = Vector3(4.6, 2.8, 0.5)
+
+[sub_resource type="BoxShape3D" id="s3"]
+size = Vector3(4.6, 2.8, 0.5)
+
+[sub_resource type="BoxMesh" id="m4"]
+material = SubResource("wm")
+size = Vector3(1.2, 0.6, 0.5)
+
+[sub_resource type="BoxShape3D" id="s4"]
+size = Vector3(1.2, 0.6, 0.5)
+
+[sub_resource type="BoxMesh" id="m5"]
+material = SubResource("wm")
+size = Vector3(1.2, 0.6, 0.5)
+
+[sub_resource type="BoxShape3D" id="s5"]
+size = Vector3(1.2, 0.6, 0.5)
+
+[sub_resource type="BoxMesh" id="m6"]
+material = SubResource("wm")
+size = Vector3(0.5, 2.8, 7.5)
+
+[sub_resource type="BoxShape3D" id="s6"]
+size = Vector3(0.5, 2.8, 7.5)
+
+[sub_resource type="BoxMesh" id="m7"]
+material = SubResource("wm")
+size = Vector3(0.5, 2.8, 7.5)
+
+[sub_resource type="BoxShape3D" id="s7"]
+size = Vector3(0.5, 2.8, 7.5)
+
+[sub_resource type="BoxMesh" id="m8"]
+material = SubResource("wm")
+size = Vector3(14, 2.8, 0.5)
+
+[sub_resource type="BoxShape3D" id="s8"]
+size = Vector3(14, 2.8, 0.5)
+
+[sub_resource type="BoxMesh" id="m9"]
+material = SubResource("wm")
+size = Vector3(0.5, 2.8, 6.5)
+
+[sub_resource type="BoxShape3D" id="s9"]
+size = Vector3(0.5, 2.8, 6.5)
+
+[sub_resource type="StandardMaterial3D" id="gold"]
+albedo_color = Color(1, 0.72, 0.16, 1)
+metallic = 0.85
+roughness = 0.28
+emission_enabled = true
+emission = Color(0.45, 0.24, 0.02, 1)
+
+[sub_resource type="TorusMesh" id="kr"]
+material = SubResource("gold")
+inner_radius = 0.06
+outer_radius = 0.12
+
+[sub_resource type="BoxMesh" id="ks"]
+material = SubResource("gold")
+size = Vector3(0.05, 0.4, 0.05)
+
+[sub_resource type="BoxMesh" id="kt"]
+material = SubResource("gold")
+size = Vector3(0.14, 0.05, 0.04)
+
+[sub_resource type="SphereShape3D" id="kball"]
+radius = 0.5
+
+[node name="Doors" type="Node3D"]
+
+[node name="Floor" type="StaticBody3D" parent="."]
+position = Vector3(0, -0.25, 0)
+
+[node name="Mesh" type="MeshInstance3D" parent="Floor"]
+mesh = SubResource("fm")
+
+[node name="Shape" type="CollisionShape3D" parent="Floor"]
+shape = SubResource("fs")
+
+[node name="Tree1" parent="." instance=ExtResource("3")]
+position = Vector3(-8, 0, -9)
+rotation_degrees = Vector3(0, 77, 0)
+scale = Vector3(1.1, 1.1, 1.1)
+
+[node name="Tree2" parent="." instance=ExtResource("3")]
+position = Vector3(-10, 0, -3)
+rotation_degrees = Vector3(0, 154, 0)
+scale = Vector3(1.3, 1.3, 1.3)
+
+[node name="Tree3" parent="." instance=ExtResource("3")]
+position = Vector3(9, 0, -9)
+rotation_degrees = Vector3(0, 231, 0)
+scale = Vector3(1.2, 1.2, 1.2)
+
+[node name="Tree4" parent="." instance=ExtResource("3")]
+position = Vector3(11, 0, -4)
+rotation_degrees = Vector3(0, 308, 0)
+scale = Vector3(1, 1, 1)
+
+[node name="Tree5" parent="." instance=ExtResource("3")]
+position = Vector3(3, 0, -12)
+rotation_degrees = Vector3(0, 25, 0)
+scale = Vector3(1.4, 1.4, 1.4)
+
+[node name="Tree6" parent="." instance=ExtResource("3")]
+position = Vector3(-3, 0, -13)
+rotation_degrees = Vector3(0, 102, 0)
+scale = Vector3(1.2, 1.2, 1.2)
+
+[node name="Tree7" parent="." instance=ExtResource("3")]
+position = Vector3(10, 0, 4)
+rotation_degrees = Vector3(0, 179, 0)
+scale = Vector3(1.2, 1.2, 1.2)
+
+[node name="Tree8" parent="." instance=ExtResource("3")]
+position = Vector3(-9, 0, 5)
+rotation_degrees = Vector3(0, 256, 0)
+scale = Vector3(1.1, 1.1, 1.1)
+
+[node name="Tree9" parent="." instance=ExtResource("3")]
+position = Vector3(6, 0, -14)
+rotation_degrees = Vector3(0, 333, 0)
+scale = Vector3(1, 1, 1)
+
+[node name="Tree10" parent="." instance=ExtResource("3")]
+position = Vector3(-13, 0, -11)
+rotation_degrees = Vector3(0, 50, 0)
+scale = Vector3(1.5, 1.5, 1.5)
+
+[node name="Tree11" parent="." instance=ExtResource("3")]
+position = Vector3(14, 0, -12)
+rotation_degrees = Vector3(0, 127, 0)
+scale = Vector3(1.5, 1.5, 1.5)
+
+[node name="Tree12" parent="." instance=ExtResource("3")]
+position = Vector3(-6, 0, -16)
+rotation_degrees = Vector3(0, 204, 0)
+scale = Vector3(1.3, 1.3, 1.3)
+
+[node name="Player" type="CharacterBody3D" parent="." groups=["player"]]
+position = Vector3(-1.9, 0.05, 2.4)
+script = ExtResource("1")
+
+[node name="Shape" type="CollisionShape3D" parent="Player"]
+position = Vector3(0, 0.85, 0)
+shape = SubResource("body")
+
+[node name="Model" parent="Player" instance=ExtResource("2")]
+
+[node name="SpringArm3D" type="SpringArm3D" parent="Player"]
+position = Vector3(0, 1.5, 0)
+rotation_degrees = Vector3(-15, 0, 0)
+shape = SubResource("ball")
+spring_length = 3.5
+
+[node name="Camera3D" type="Camera3D" parent="Player/SpringArm3D"]
+current = true
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="."]
+environment = SubResource("env")
+
+[node name="Sun" type="DirectionalLight3D" parent="."]
+rotation_degrees = Vector3(-42, 40, 0)
+light_color = Color(1, 0.94, 0.84, 1)
+light_energy = 1.3
+shadow_enabled = true
+directional_shadow_max_distance = 60.0
+
+[node name="Wall1" type="StaticBody3D" parent="."]
+position = Vector3(-4.8, 1.4, -2)
+
+[node name="Mesh" type="MeshInstance3D" parent="Wall1"]
+mesh = SubResource("m1")
+
+[node name="Shape" type="CollisionShape3D" parent="Wall1"]
+shape = SubResource("s1")
+
+[node name="Wall2" type="StaticBody3D" parent="."]
+position = Vector3(0, 1.4, -2)
+
+[node name="Mesh" type="MeshInstance3D" parent="Wall2"]
+mesh = SubResource("m2")
+
+[node name="Shape" type="CollisionShape3D" parent="Wall2"]
+shape = SubResource("s2")
+
+[node name="Wall3" type="StaticBody3D" parent="."]
+position = Vector3(4.8, 1.4, -2)
+
+[node name="Mesh" type="MeshInstance3D" parent="Wall3"]
+mesh = SubResource("m3")
+
+[node name="Shape" type="CollisionShape3D" parent="Wall3"]
+shape = SubResource("s3")
+
+[node name="Wall4" type="StaticBody3D" parent="."]
+position = Vector3(-1.9, 2.5, -2)
+
+[node name="Mesh" type="MeshInstance3D" parent="Wall4"]
+mesh = SubResource("m4")
+
+[node name="Shape" type="CollisionShape3D" parent="Wall4"]
+shape = SubResource("s4")
+
+[node name="Wall5" type="StaticBody3D" parent="."]
+position = Vector3(1.9, 2.5, -2)
+
+[node name="Mesh" type="MeshInstance3D" parent="Wall5"]
+mesh = SubResource("m5")
+
+[node name="Shape" type="CollisionShape3D" parent="Wall5"]
+shape = SubResource("s5")
+
+[node name="Wall6" type="StaticBody3D" parent="."]
+position = Vector3(-7, 1.4, -5.5)
+
+[node name="Mesh" type="MeshInstance3D" parent="Wall6"]
+mesh = SubResource("m6")
+
+[node name="Shape" type="CollisionShape3D" parent="Wall6"]
+shape = SubResource("s6")
+
+[node name="Wall7" type="StaticBody3D" parent="."]
+position = Vector3(7, 1.4, -5.5)
+
+[node name="Mesh" type="MeshInstance3D" parent="Wall7"]
+mesh = SubResource("m7")
+
+[node name="Shape" type="CollisionShape3D" parent="Wall7"]
+shape = SubResource("s7")
+
+[node name="Wall8" type="StaticBody3D" parent="."]
+position = Vector3(0, 1.4, -9)
+
+[node name="Mesh" type="MeshInstance3D" parent="Wall8"]
+mesh = SubResource("m8")
+
+[node name="Shape" type="CollisionShape3D" parent="Wall8"]
+shape = SubResource("s8")
+
+[node name="Wall9" type="StaticBody3D" parent="."]
+position = Vector3(0, 1.4, -5.5)
+
+[node name="Mesh" type="MeshInstance3D" parent="Wall9"]
+mesh = SubResource("m9")
+
+[node name="Shape" type="CollisionShape3D" parent="Wall9"]
+shape = SubResource("s9")
+
+[node name="WoodDoor" parent="." instance=ExtResource("6")]
+position = Vector3(-1.9, 0, -2)
+
+[node name="LockedDoor" parent="." instance=ExtResource("6")]
+position = Vector3(1.9, 0, -2)
+key_name = "gold key"
+
+[node name="Key" type="Area3D" parent="."]
+position = Vector3(-3.6, 1, -6)
+script = ExtResource("7")
+
+[node name="Shape" type="CollisionShape3D" parent="Key"]
+shape = SubResource("kball")
+
+[node name="Ring" type="MeshInstance3D" parent="Key"]
+position = Vector3(0, 0.26, 0)
+rotation = Vector3(1.5708, 0, 0)
+mesh = SubResource("kr")
+
+[node name="Stick" type="MeshInstance3D" parent="Key"]
+mesh = SubResource("ks")
+
+[node name="Tooth1" type="MeshInstance3D" parent="Key"]
+position = Vector3(0.07, -0.17, 0)
+mesh = SubResource("kt")
+
+[node name="Tooth2" type="MeshInstance3D" parent="Key"]
+position = Vector3(0.07, -0.06, 0)
+mesh = SubResource("kt")

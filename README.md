@@ -4,7 +4,7 @@ Fourteen small examples for Godot 4 in one project. Each one does one thing, wit
 
 ![Sky, water, texture, animated fox, explosion and forest in Godot 4](pictures/examples.jpg)
 
-[Download as ZIP](https://github.com/samautogear-commits/godot-4-examples/archive/refs/heads/main.zip), open `project.godot` in Godot 4 and press F5. Tab shows the next example. All fifteen were run in Godot 4.8.
+[Download as ZIP](https://github.com/samautogear-commits/godot-4-examples/archive/refs/heads/main.zip), open `project.godot` in Godot 4 and press F5. Tab shows the next example. All sixteen were run in Godot 4.8.
 
 | Example | Script | Guide with steps |
 |---|---|---|
@@ -23,6 +23,7 @@ Fourteen small examples for Godot 4 in one project. Each one does one thing, wit
 | Enemy that sees the player and follows around walls | [enemy.gd](enemy/enemy.gd) | [How to make an enemy follow the player](https://samautogear-commits.github.io/guides/godot-enemy-follow/) |
 | Third person camera that never goes into walls, with walk, run and jump | [third_person.gd](camera/third_person.gd) | [How to make a third person camera](https://samautogear-commits.github.io/guides/godot-third-person-camera/) |
 | Coins to pick up, with a counter and a sound | [coin.gd](coins/coin.gd) | [How to make coins](https://samautogear-commits.github.io/guides/godot-coins/) |
+| Doors that open with E, swing away from you and can need a key | [door.gd](doors/door.gd) | [How to make a door](https://samautogear-commits.github.io/guides/godot-doors/) |
 
 ## More models, sounds and pictures
 
