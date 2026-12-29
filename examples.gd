@@ -16,6 +16,7 @@ const EXAMPLES := [
 	["save", "Save and load. Click on the table, then F5 saves and F9 loads"],
 	["daynight", "Day and night. Hold the right arrow key to run the time"],
 	["enemy", "A robot that sees you. Walk with the arrow keys and hide behind the walls"],
+	["camera", "Third person camera. Click, then turn with the mouse. W A S D walk, Shift runs, Space jumps, Escape frees the mouse"],
 ]
 
 var current: Node

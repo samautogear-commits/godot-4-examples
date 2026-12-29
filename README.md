@@ -1,10 +1,10 @@
 # Godot 4 examples
 
-Thirteen small examples for Godot 4 in one project. Each one does one thing, with one short script to copy. No add-ons.
+Fourteen small examples for Godot 4 in one project. Each one does one thing, with one short script to copy. No add-ons.
 
 ![Sky, water, texture, animated fox, explosion and forest in Godot 4](pictures/examples.jpg)
 
-[Download as ZIP](https://github.com/samautogear-commits/godot-4-examples/archive/refs/heads/main.zip), open `project.godot` in Godot 4 and press F5. Tab shows the next example. All thirteen were run in Godot 4.8.
+[Download as ZIP](https://github.com/samautogear-commits/godot-4-examples/archive/refs/heads/main.zip), open `project.godot` in Godot 4 and press F5. Tab shows the next example. All fourteen were run in Godot 4.8.
 
 | Example | Script | Guide with steps |
 |---|---|---|
@@ -21,6 +21,7 @@ Thirteen small examples for Godot 4 in one project. Each one does one thing, wit
 | Save and load, with a spare save | [save_game.gd](save/save_game.gd) | [How to save and load a game](https://samautogear-commits.github.io/guides/godot-save-game/) |
 | Day and night with stars, moon and lamps | [day_night.gd](daynight/day_night.gd) | [How to make day and night](https://samautogear-commits.github.io/guides/godot-day-night/) |
 | Enemy that sees the player and follows around walls | [enemy.gd](enemy/enemy.gd) | [How to make an enemy follow the player](https://samautogear-commits.github.io/guides/godot-enemy-follow/) |
+| Third person camera that never goes into walls, with walk, run and jump | [third_person.gd](camera/third_person.gd) | [How to make a third person camera](https://samautogear-commits.github.io/guides/godot-third-person-camera/) |
 
 ## More models, sounds and pictures
 
