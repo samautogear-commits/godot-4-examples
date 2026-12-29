@@ -1,5 +1,5 @@
 extends Node
-# Shows the examples one after the other. Press 1 to 9, 0, - or =, or Tab for the next one.
+# Shows the examples one after the other. Tab shows the next one. The keys 1 to 9, 0, - and = open the first twelve.
 # Every example also runs alone: open its scene and press F6.
 
 const EXAMPLES := [
@@ -15,6 +15,7 @@ const EXAMPLES := [
 	["health", "Health bars. Space hits the robot, H hits you, J heals you"],
 	["save", "Save and load. Click on the table, then F5 saves and F9 loads"],
 	["daynight", "Day and night. Hold the right arrow key to run the time"],
+	["enemy", "A robot that sees you. Walk with the arrow keys and hide behind the walls"],
 ]
 
 var current: Node
