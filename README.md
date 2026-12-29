@@ -23,7 +23,7 @@ Eleven small examples for Godot 4 in one project. Each one does one thing, with 
 ## More models, sounds and pictures
 
 - Free: [free game assets](https://github.com/samautogear-commits/free-game-assets) and the [free game kit](https://lanternrocket.itch.io/free-game-kit)
-- Whole packs for $1 each: [animated animals and people](https://lanternrocket.itch.io/64-animated-animals), [food models](https://lanternrocket.itch.io/145-food-models), [skies](https://lanternrocket.itch.io/32-game-skies), [effects](https://lanternrocket.itch.io/33-game-effects), [nature models](https://lanternrocket.itch.io/88-nature-models), [icons](https://lanternrocket.itch.io/384-game-icons), [menu pieces](https://lanternrocket.itch.io/game-menu-pack), [surfaces with maker tools](https://lanternrocket.itch.io/64-game-surfaces), [sci-fi sounds](https://lanternrocket.itch.io/sci-fi-sound-pack)
+- Whole packs for $2.99 to $4.99: [animated animals and people](https://lanternrocket.itch.io/64-animated-animals), [food models](https://lanternrocket.itch.io/145-food-models), [skies](https://lanternrocket.itch.io/32-game-skies), [effects](https://lanternrocket.itch.io/33-game-effects), [nature models](https://lanternrocket.itch.io/88-nature-models), [icons](https://lanternrocket.itch.io/384-game-icons), [menu pieces](https://lanternrocket.itch.io/game-menu-pack), [surfaces with maker tools](https://lanternrocket.itch.io/64-game-surfaces), [sci-fi sounds](https://lanternrocket.itch.io/sci-fi-sound-pack)
 - Make your own in the browser: [sky maker](https://samautogear-commits.github.io/sky-maker/), [texture maker](https://samautogear-commits.github.io/texture-maker/), [sound maker](https://samautogear-commits.github.io/sound-maker/)
 
 ## What you may do
