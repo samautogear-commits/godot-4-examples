@@ -17,6 +17,7 @@ const EXAMPLES := [
 	["daynight", "Day and night. Hold the right arrow key to run the time"],
 	["enemy", "A robot that sees you. Walk with the arrow keys and hide behind the walls"],
 	["camera", "Third person camera. Click, then turn with the mouse. W A S D walk, Shift runs, Space jumps, Escape frees the mouse"],
+	["coins", "Pick up all ten coins. Click, then turn with the mouse. W A S D walk, Shift runs, Space jumps"],
 ]
 
 var current: Node
