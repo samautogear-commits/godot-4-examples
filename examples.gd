@@ -1,5 +1,5 @@
 extends Node
-# Shows the examples one after the other. Press 1 to 9 or 0, or Tab for the next one.
+# Shows the examples one after the other. Press 1 to 9, 0 or -, or Tab for the next one.
 # Every example also runs alone: open its scene and press F6.
 
 const EXAMPLES := [
@@ -13,6 +13,7 @@ const EXAMPLES := [
 	["inventory", "Bag with drag and drop"],
 	["menu", "Main menu with options and volume"],
 	["health", "Health bars. Space hits the robot, H hits you, J heals you"],
+	["save", "Save and load. Click on the table, then F5 saves and F9 loads"],
 ]
 
 var current: Node
@@ -51,3 +52,5 @@ func _input(event: InputEvent) -> void:
 			open(event.keycode - KEY_1)
 		elif event.keycode == KEY_0:
 			open(9)
+		elif event.keycode == KEY_MINUS:
+			open(10)
