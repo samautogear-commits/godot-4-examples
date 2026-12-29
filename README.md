@@ -1,10 +1,10 @@
 # Godot 4 examples
 
-Eleven small examples for Godot 4 in one project. Each one does one thing, with one short script to copy. No add-ons.
+Twelve small examples for Godot 4 in one project. Each one does one thing, with one short script to copy. No add-ons.
 
 ![Sky, water, texture, animated fox, explosion and forest in Godot 4](pictures/examples.jpg)
 
-[Download as ZIP](https://github.com/samautogear-commits/godot-4-examples/archive/refs/heads/main.zip), open `project.godot` in Godot 4 and press F5. Tab shows the next example. All eleven were run in Godot 4.8.
+[Download as ZIP](https://github.com/samautogear-commits/godot-4-examples/archive/refs/heads/main.zip), open `project.godot` in Godot 4 and press F5. Tab shows the next example. All twelve were run in Godot 4.8.
 
 | Example | Script | Guide with steps |
 |---|---|---|
@@ -19,6 +19,7 @@ Eleven small examples for Godot 4 in one project. Each one does one thing, with 
 | Main menu and pause menu, with a volume that is saved | [menu.gd](menu/menu.gd) | [How to make a main menu](https://samautogear-commits.github.io/guides/godot-main-menu/) |
 | Health bar on the screen and above an enemy | [health_bar.gd](health/health_bar.gd) | [How to make a health bar](https://samautogear-commits.github.io/guides/godot-health-bar/) |
 | Save and load, with a spare save | [save_game.gd](save/save_game.gd) | [How to save and load a game](https://samautogear-commits.github.io/guides/godot-save-game/) |
+| Day and night with stars, moon and lamps | [day_night.gd](daynight/day_night.gd) | [How to make day and night](https://samautogear-commits.github.io/guides/godot-day-night/) |
 
 ## More models, sounds and pictures
 
