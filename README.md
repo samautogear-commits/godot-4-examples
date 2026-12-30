@@ -24,6 +24,7 @@ Fourteen small examples for Godot 4 in one project. Each one does one thing, wit
 | Third person camera that never goes into walls, with walk, run and jump | [third_person.gd](camera/third_person.gd) | [How to make a third person camera](https://samautogear-commits.github.io/guides/godot-third-person-camera/) |
 | Coins to pick up, with a counter and a sound | [coin.gd](coins/coin.gd) | [How to make coins](https://samautogear-commits.github.io/guides/godot-coins/) |
 | Doors that open with E, swing away from you and can need a key | [door.gd](doors/door.gd) | [How to make a door](https://samautogear-commits.github.io/guides/godot-doors/) |
+| Moving platforms and a lift that carry the player | [moving_platform.gd](platform/moving_platform.gd) | [How to make a moving platform](https://samautogear-commits.github.io/guides/godot-moving-platform/) |
 
 ## More models, sounds and pictures
 
